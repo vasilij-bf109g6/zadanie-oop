@@ -33,3 +33,9 @@ class Cow(Animal):
 animals = [Dog(), Cat(), Cow(), Animal()]
 for a in animals:
     print(f"{a.make_sound()} → {a.move()}")
+
+# вывод
+# Woof! Woof! → runs
+# Meow! → walks silently
+# Moo! → walks slowly
+# Some animal sound → moves

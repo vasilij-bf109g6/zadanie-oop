@@ -41,3 +41,13 @@ print(t.get_history())
 hist = t.get_history()
 hist.append(999)
 print(t.get_history())
+
+# output
+
+# 25
+# 77.0
+# celsius=30, fahrenheit=86.0, история [25, 30]
+# Ошибка: ниже абсолютного нуля
+# значение 30
+# [25, 30]
+# [25, 30]

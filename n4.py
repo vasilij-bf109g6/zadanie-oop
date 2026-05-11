@@ -44,3 +44,10 @@ print(bike.info())
 print(bike.honk())
 print(bike.wheelie())
 
+# output
+# Brand: Toyota, Speed: 180 km/h, Doors: 4
+# Beep beep!
+# Trunk opened
+# Brand: Harley, Speed: 120 km/h
+# Beep! (louder)
+# Doing a wheelie!
